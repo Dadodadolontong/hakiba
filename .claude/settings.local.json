@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker compose:*)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(curl -s http://localhost:8000/api/v1/brands)",
+      "Bash(curl -s -X POST http://localhost:8000/api/v1/brands -H 'Content-Type: application/json' -d '{\"name\":\"Hakiba\",\"handle\":\"hakiba.id\",\"tone\":\"casual, practical, warm\",\"target_audience\":\"Young professional women 22-32 urban Indonesia\",\"language_mix\":\"Bahasa+English\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s \"http://localhost:8000/docs\" -o /dev/null -w \"%{http_code}\")",
+      "Bash(curl -s http://localhost:8000/api/v1/brands/1/products)",
+      "Bash(sudo chmod:*)"
+    ]
+  }
+}
